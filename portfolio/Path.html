@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Joseph Portfolio</title>
+    <link rel="stylesheet" href="path.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    />
+  </head>
+  <body>
+    <nav>
+      <div class="container nav-container">
+        <h1 class="logo">Amelia</h1>
+
+        <div class="links">
+          <a href="#">Home</a>
+          <a href="#">About</a>
+          <a href="#">Skills</a>
+          <a href="#">Services</a>
+          <a href="#">Blogs</a>
+        </div>
+
+        <button class="contact-btn">Contact Us</button>
+      </div>
+    </nav>
+
+    <section class="hero">
+      <div class="container hero-container">
+        <div class="hero-image">
+          <img src="Imag123.jpg" alt="Amelia" />
+        </div>
+
+        <div class="hero-content">
+          <h1>Hey I'm <span>Joseph</span></h1>
+          <h2>I'm a <span>Web Developer</span></h2>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Amet porro
+            nisi ullam suscipit accusantium fugiat illum consequuntur error
+            voluptatum alias. Officiis tempora cupiditate unde odit quis placeat
+            minima? Ab, enim!
+          </p>
+
+          <div class="socials">
+            <span>○</span><span>○</span><span>○</span><span>○</span>
+          </div>
+
+          <button class="download">Download CV</button>
+        </div>
+      </div>
+    </section>
+
+    <script>
+      const toggle = document.querySelector(".contact-btn");
+      toggle.addEventListener("click", () => {
+        document.body.classList.toggle("dark");
+      });
+    </script>
+
+    <section class="sub-section">
+      <div class="sub-container">
+        <div class="sub-content">
+          <h2>About ME</h2>
+          <p>
+            I am a passionate front-end developer currently learning HTML, CSS,
+            and JavaScript. I enjoy building responsive websites and solving
+            problems with code. My goal is to become a professional web
+            developer and build modern, user-friendly applications.
+          </p>
+
+          <button onclick="changeBtnText(this)">Click Me</button>
+        </div>
+
+        <div class="sec-image">
+          <img src="secondimg111.jpg" alt="" />
+        </div>
+      </div>
+    </section>
+
+    <section class="SUb-project">
+      <div class="project-container">
+        <div class="project-content">
+          <h1>Technical Skills</h1>
+          <h3>
+            I use HTML5 to structure web pages properly using semantic elements
+            like header, section, article, and footer.
+          </h3>
+          <p>
+            I use CSS3 to style and design responsive layouts using Flexbox,
+            positioning, and media queries.
+          </p>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Deleniti ab
+            in officia assumenda veritatis, accusamus illum perspiciatis, quae
+            veniam aut laudantium earum natus, magni dignissimos incidunt animi
+            eligendi aperiam dolores.
+          </p>
+
+        </div>
+
+        <div class="project-image">
+          <img src="sec 3 image.jpg" alt="" />
+        </div>
+      </div>
+    </section> 
+
+
+    <footer class="footer">
+  <div class="footer-container">
+    <p>&copy; 2026 Joseph Portfolio. All rights reserved.</p>
+    <div class="footer-links">
+      <a href="#">Privacy Policy</a>
+      <a href="#">Terms of Service</a>
+      <a href="#">Contact</a>
+    </div>
+    <div class="footer-socials">
+      <i class="fa-brands fa-github"></i>
+      <i class="fa-brands fa-facebook"></i>
+      <i class="fa-brands fa-linkedin"></i>
+      <i class="fa-brands fa-whatsapp"></i>
+    </div>
+  </div>
+</footer>
+
+    <script src="path.js"></script>
+  </body>
+</html>
